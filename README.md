@@ -19,7 +19,7 @@ On Windows, you can also double-click **Start Compiler Studio.cmd**. Keep the te
 | Feature | Requirement |
 | --- | --- |
 | Open the workbench and inspect source | Node.js 20 or newer |
-| Compile C and C++ | `gcc` and `g++` on PATH. Set `CC` or `CXX` to use a different GCC-compatible compiler. |
+| Compile C and C++ | `gcc` and `g++` on PATH. C uses C17 and retries with C11 if an older GCC rejects the C17 flag. C++ uses C++17. Set `CC` or `CXX` to use a different GCC-compatible compiler. |
 | Compile Java | A JDK with `javac` and `java` on PATH or configured through `JAVA_HOME`. Windows can also use the JDK in a default Android Studio installation. |
 
 The status at the top of the lab shows which compilers need setup. There are no npm packages to install.
